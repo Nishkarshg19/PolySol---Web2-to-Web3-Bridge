@@ -1,0 +1,3 @@
+{
+  "output": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.0;\ncontract Calculator {\n    function add(uint256 a, uint256 b) public returns (uint256) {\n        return a + b;\n    }\n}"
+}

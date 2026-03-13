@@ -1,0 +1,74 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* User Palette */
+  --color-first: #3a7563;
+  /* Dark Brown/Grey - Background */
+  --color-second: #392f2f;
+  /* Dark Green - Secondary/Panels */
+  --color-third: #59a985;
+  /* Medium Green - Primary/Accents */
+  --color-fourth: #e6d3a7;
+  /* Beige/Cream - Text/Foreground */
+
+  --background: var(--color-first);
+  --foreground: var(--color-fourth);
+
+  --primary: var(--color-third);
+  --primary-foreground: #ffffff;
+
+  --secondary: var(--color-second);
+  --secondary-foreground: var(--color-fourth);
+
+  --muted: rgba(58, 117, 99, 0.5);
+  --muted-foreground: rgba(230, 211, 167, 0.7);
+
+  --accent: var(--color-third);
+  --accent-foreground: #ffffff;
+
+  --border: rgba(230, 211, 167, 0.1);
+  --input: rgba(58, 117, 99, 0.3);
+  --ring: var(--color-third);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.glass {
+  background: rgba(57, 47, 47, 0.7);
+  /* based on color-first */
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.glass-panel {
+  background: rgba(58, 117, 99, 0.1);
+  /* based on color-second */
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(230, 211, 167, 0.05);
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(89, 169, 133, 0.5);
+}
+/* Background helper */
+.bg-background {
+  background-image: url('/1765646484465.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+
+.hero-video {
+  object-fit: cover;
+  filter: saturate(0.98) brightness(0.95);
+}
+

@@ -1,0 +1,7 @@
+
+class SimpleEscrow {
+    constructor(adminAddress) {}
+
+    // Equivalent to a 'payable' function in Solidity
+    async deposit(sender, amount) {}
+}

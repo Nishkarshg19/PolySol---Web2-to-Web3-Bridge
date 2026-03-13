@@ -1,0 +1,205 @@
+{
+  "name": "SimpleEscrow",
+  "kind": "contract",
+  "structs": [],
+  "events": [],
+  "modifiers": [],
+  "stateVariables": [
+    {
+      "name": "admin",
+      "type": {
+        "kind": "struct",
+        "name": "address"
+      },
+      "visibility": "private",
+      "initialValue": null
+    },
+    {
+      "name": "balances",
+      "type": {
+        "kind": "mapping",
+        "keyType": {
+          "kind": "struct",
+          "name": "address"
+        },
+        "valueType": {
+          "kind": "struct",
+          "name": "uint256"
+        }
+      },
+      "visibility": "private",
+      "initialValue": null
+    },
+    {
+      "name": "deposits",
+      "type": {
+        "kind": "mapping",
+        "keyType": {
+          "kind": "struct",
+          "name": "address"
+        },
+        "valueType": {
+          "kind": "struct",
+          "name": "uint256"
+        }
+      },
+      "visibility": "private",
+      "initialValue": null
+    },
+    {
+      "name": "isLocked",
+      "type": {
+        "kind": "primitive",
+        "type": "bool"
+      },
+      "visibility": "private",
+      "initialValue": null
+    }
+  ],
+  "functions": [
+    {
+      "name": "SimpleEscrow",
+      "parameters": [
+        {
+          "name": "adminAddress",
+          "type": {
+            "kind": "struct",
+            "name": "address"
+          }
+        }
+      ],
+      "mutability": "nonpayable",
+      "isPayable": false,
+      "modifiers": [],
+      "returns": null,
+      "statements": [
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "name": "deposit",
+      "parameters": [
+        {
+          "name": "sender",
+          "type": {
+            "kind": "struct",
+            "name": "address"
+          }
+        },
+        {
+          "name": "amount",
+          "type": {
+            "kind": "struct",
+            "name": "uint256"
+          }
+        }
+      ],
+      "mutability": "nonpayable",
+      "isPayable": false,
+      "modifiers": [],
+      "returns": null,
+      "statements": [
+        {
+          "type": "VariableDeclaration",
+          "name": "currentBalance",
+          "dataType": {
+            "kind": "struct",
+            "name": "uint256"
+          },
+          "initialValue": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "name": "releaseFunds",
+      "parameters": [
+        {
+          "name": "payee",
+          "type": {
+            "kind": "struct",
+            "name": "address"
+          }
+        },
+        {
+          "name": "amount",
+          "type": {
+            "kind": "struct",
+            "name": "uint256"
+          }
+        }
+      ],
+      "mutability": "nonpayable",
+      "isPayable": false,
+      "modifiers": [],
+      "returns": {
+        "kind": "primitive",
+        "type": "bool"
+      },
+      "statements": [
+        {
+          "type": "VariableDeclaration",
+          "name": "available",
+          "dataType": {
+            "kind": "struct",
+            "name": "uint256"
+          },
+          "initialValue": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        },
+        {
+          "type": "Expression",
+          "expression": {
+            "type": "Identifier",
+            "name": "unknown"
+          }
+        }
+      ]
+    }
+  ]
+}
